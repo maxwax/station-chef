@@ -6,13 +6,13 @@ This cookbook was developed in 2020 as a way to level up my Chef skills.
 
 As a Fedora user who traditionally performs a fresh install with every new release of Fedora Linux, this script has been very helpful in minimizing the time and effort required to re-configure my environment with all things that make it feel like *my* workstation.
 
-January 2026: I'm migrating from Chef to Ansible, so `station` is now `station-chef` and Fedora 43 will be the last version of Linux supported by chef-station.  This repo will remain as an archive of my Chef work, but don't expect it support for it.
+December 2026: I'm migrating from Chef to Ansible, so `station` is now `station-chef` and Fedora 45 will be the last version of Linux supported by chef-station.  This repo will remain as an archive of my Chef work, but don't expect it support for it.
 
 ## Features
 
-Support for Fedora 42 and 43.
+Support for Fedora 44, 45.
 
-Past support existed for Fedora 40 and 41. While still present, no one should be using these unsupported Fedora versions anymore.
+Past support existed for Fedora 40-43. While still present, no one should be using these unsupported Fedora versions anymore.
 
 ### System Focused Actions
 
@@ -29,7 +29,7 @@ Station performs the following _major_ actions in addition to a variety of small
 
 * Installs [Google Chrome](https://www.google.com/chrome/)
 
-* Installs [Microsoft VS Code Editor](https://code.visualstudio.com/docs/setup/linux)]
+* Installs [Microsoft VS Code](https://code.visualstudio.com/docs/setup/linux)]
 
 * Installs [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads) hypervisor for Linux
 
@@ -289,7 +289,9 @@ This a collection of quick manual steps which I've left out of `station-chef` so
 
 #### Hostname
 
-* Set a static hostname, otherwise the hostname is set by DHCP.
+* Set a static hostname.
+
+    * This is to preserve scripts and activities that expect a traditional static Unix hostname for each host.
 
     ```bash
     sudo hostnamectl set-hostname mynode.maxlab
@@ -347,8 +349,6 @@ I could figure out how to automate setting them, but since GUI environments like
 * Configure the initial default wired network connection as needed
 
 * If in a home environment test it and ensure the DHCP server is providing a static IP by recognizing this hardware's MAC address.
-
-#### Bluetooth
 
 #### Displays
 
