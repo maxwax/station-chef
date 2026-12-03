@@ -52,7 +52,7 @@ check_chef
 if [[ $CHEF_SEEN == false ]]
 then
 
-  wget --output-document=${DL}/chef-workstation-latest.rpm http://maxwellspangler.com/s3/chef/chef-workstation-latest.rpm
+  wget --output-document=${DL}/chef-workstation-latest.rpm https://maxwellspangler.com/s3/chef/chef-workstation-latest.rpm
   WGET_ERR=$?
   if [[ $WGET_ERR -gt 0 ]]
   then
